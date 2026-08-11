@@ -18,19 +18,20 @@ export const Header: React.FC = () => {
       borderBottom: '1px solid rgba(255, 255, 255, 0.06)',
       boxShadow: '0 4px 30px rgba(0, 0, 0, 0.1)',
     }}>
-      <span style={{
+      <a href="#" style={{
         fontSize: '22px',
         fontWeight: 700,
         letterSpacing: '0.02em',
         color: '#ffffff',
         flexShrink: 0,
+        textDecoration: 'none',
       }}>
         100xmail
-      </span>
+      </a>
 
       <div style={{ flex: 1 }} />
 
-      <nav style={{ display: 'flex', gap: '48px', flexShrink: 0 }}>
+      <nav style={{ display: 'flex', gap: 'clamp(24px, 4vw, 48px)', flexShrink: 0 }}>
         {['Work', 'About', 'Contact'].map(link => (
           <a
             key={link}

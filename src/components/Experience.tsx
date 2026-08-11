@@ -60,22 +60,10 @@ export const Experience: React.FC = () => {
       </div>
 
       {/* Two columns: left description + links, right team table */}
-      <div style={{
-        display: 'flex',
-        alignItems: 'flex-start',
-        justifyContent: 'space-between',
-        gap: '40px',
-      }}>
+      <div className="flex flex-col md:flex-row items-start justify-between gap-10">
 
         {/* Left: paragraph + links */}
-        <div style={{
-          display: 'flex',
-          flexDirection: 'column',
-          gap: '40px',
-          maxWidth: '320px',
-          flexShrink: 0,
-          paddingTop: '12px',
-        }}>
+        <div className="flex flex-col gap-10 max-w-full md:max-w-[320px] shrink-0 pt-3">
           <motion.p style={{
             fontSize: '14px',
             fontWeight: 400,
@@ -120,7 +108,7 @@ export const Experience: React.FC = () => {
         </div>
 
         {/* Right: team table */}
-        <div style={{ flex: 1, maxWidth: '640px' }}>
+        <div className="w-full md:flex-1 md:max-w-[640px]">
           {team.map((member, i) => {
             const isHovered = hoveredMember === i;
             return (

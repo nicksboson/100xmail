@@ -108,15 +108,7 @@ export const Hero: React.FC = () => {
       </div>
 
       {/* Bio paragraph + CTA */}
-      <div style={{
-        display: 'flex',
-        flexDirection: 'column',
-        alignItems: 'center',
-        gap: '48px',
-        paddingBottom: '120px',
-        maxWidth: '80%',
-        margin: '0 auto',
-      }}>
+      <div className="flex flex-col items-center gap-12 pb-[120px] max-w-[95%] md:max-w-[80%] mx-auto">
         <motion.p style={{
           fontSize: 'clamp(16px, 1.8vw, 24px)',
           fontWeight: 500,

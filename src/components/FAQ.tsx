@@ -107,13 +107,7 @@ export const FAQ: React.FC = () => {
                     transition={{ duration: 0.3, ease: 'easeInOut' }}
                     style={{ overflow: 'hidden' }}
                   >
-                    <p style={{
-                      paddingBottom: '32px',
-                      fontSize: 'clamp(14px, 1.2vw, 16px)',
-                      color: '#6b6b6b',
-                      lineHeight: 1.6,
-                      maxWidth: '80%',
-                    }}>
+                    <p className="pb-8 text-[clamp(14px,1.2vw,16px)] text-[#6b6b6b] leading-[1.6] max-w-full md:max-w-[80%]">
                       {faq.answer}
                     </p>
                   </motion.div>

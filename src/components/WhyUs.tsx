@@ -30,11 +30,7 @@ export const WhyUs: React.FC = () => {
       </h2>
 
       {/* Three columns */}
-      <div style={{
-        display: 'grid',
-        gridTemplateColumns: 'repeat(3, 1fr)',
-        gap: '12px',
-      }}>
+      <div className="grid grid-cols-1 md:grid-cols-3 gap-3">
         {reasons.map(({ title, text }, i) => (
           <div
             key={i}

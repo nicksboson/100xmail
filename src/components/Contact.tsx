@@ -21,12 +21,11 @@ export const Contact: React.FC = () => {
     }}>
       <div>
         {/* Headline */}
-        <h2 style={{
+        <h2 className="mb-[80px] md:mb-[160px]" style={{
           fontSize: 'clamp(64px, 9vw, 140px)',
           fontWeight: 800,
           lineHeight: 0.88,
           letterSpacing: '-0.04em',
-          marginBottom: '160px',
         }}>
           <span style={{ color: '#444444', display: 'block' }}>
             Let's <span style={{ fontFamily: '"Times New Roman", Times, serif', fontStyle: 'italic', fontWeight: 400 }}>Build</span> Your
@@ -54,9 +53,9 @@ export const Contact: React.FC = () => {
         {/* CTA blocks */}
         <div style={{
           display: 'grid',
-          gridTemplateColumns: 'repeat(2, 1fr)',
+          gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))',
           width: '100%',
-          height: '120px',
+          minHeight: '120px',
         }}>
           {ctaBlocks.map(({ label, href, bg, hoverBg }) => (
             <a
@@ -101,7 +100,7 @@ export const Contact: React.FC = () => {
           fontWeight: 400,
           letterSpacing: '0.06em',
         }}>
-          100xmail, 2025
+          100xmail, 2026
         </span>
 
         <div style={{ display: 'flex', alignItems: 'center', gap: '20px' }}>

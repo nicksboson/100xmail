@@ -38,22 +38,11 @@ export const HowItWorks: React.FC = () => {
       </h2>
 
       {/* Four steps horizontal grid */}
-      <div style={{
-        display: 'grid',
-        gridTemplateColumns: 'repeat(4, 1fr)',
-        gap: '0',
-        borderTop: '1px solid #1e1e1e',
-      }}>
+      <div className="grid grid-cols-1 lg:grid-cols-4 border-t border-[#1e1e1e]">
         {steps.map(({ num, title, text }, i) => (
           <div
             key={i}
-            style={{
-              padding: 'clamp(28px, 3.5vw, 56px) clamp(20px, 2.5vw, 40px)',
-              borderRight: i < steps.length - 1 ? '1px solid #1e1e1e' : 'none',
-              display: 'flex',
-              flexDirection: 'column',
-              gap: '20px',
-            }}
+            className="flex flex-col gap-5 p-[clamp(28px,3.5vw,56px)_clamp(20px,2.5vw,40px)] border-b lg:border-b-0 lg:border-r border-[#1e1e1e] last:border-0"
           >
             <span style={{
               fontSize: 'clamp(36px, 4vw, 60px)',

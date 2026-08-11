@@ -44,8 +44,8 @@ export const Services: React.FC = () => {
   const { scrollYProgress } = useScroll({ target: targetRef });
   const x = useTransform(scrollYProgress, [0, 1], ['0%', '-75%']);
 
-  const CARD_W = 'min(480px, 42vw)';
-  const CARD_H = 'min(520px, 58vh)';
+  const CARD_W = 'clamp(280px, 85vw, 480px)';
+  const CARD_H = 'clamp(320px, 60vh, 520px)';
 
   return (
     <section id="services" ref={targetRef} style={{ position: 'relative', height: '420vh' }}>

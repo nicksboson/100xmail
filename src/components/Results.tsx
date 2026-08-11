@@ -39,22 +39,11 @@ export const Results: React.FC = () => {
       </div>
 
       {/* Stat blocks */}
-      <div style={{
-        display: 'grid',
-        gridTemplateColumns: 'repeat(3, 1fr)',
-        gap: '0',
-        borderTop: '1px solid #1e1e1e',
-      }}>
+      <div className="grid grid-cols-1 md:grid-cols-3 border-t border-[#1e1e1e]">
         {stats.map(({ value, label }, i) => (
           <div
             key={i}
-            style={{
-              padding: 'clamp(32px, 4vw, 64px) clamp(24px, 3vw, 48px)',
-              borderRight: i < stats.length - 1 ? '1px solid #1e1e1e' : 'none',
-              display: 'flex',
-              flexDirection: 'column',
-              gap: '16px',
-            }}
+            className="flex flex-col gap-4 border-b md:border-b-0 md:border-r border-[#1e1e1e] last:border-0 p-[clamp(32px,4vw,64px)_clamp(24px,3vw,48px)]"
           >
             <span style={{
               fontSize: 'clamp(52px, 6vw, 96px)',
